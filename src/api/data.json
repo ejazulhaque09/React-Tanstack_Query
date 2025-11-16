@@ -1,0 +1,182 @@
+{
+    "posts": [
+        {
+            "id": 1,
+            "title": "The Silent Streets",
+            "tags": [
+                "crime",
+                "mystery",
+                "fiction"
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Echoes of Eternity",
+            "tags": [
+                "classic",
+                "drama"
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Shadows in the Library",
+            "tags": [
+                "crime",
+                "thriller"
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Whispers of the Old World",
+            "tags": [
+                "classic",
+                "historical",
+                "fiction"
+            ]
+        },
+        {
+            "id": 5,
+            "title": "The Last Detective",
+            "tags": [
+                "crime",
+                "detective",
+                "fiction"
+            ]
+        },
+        {
+            "id": 6,
+            "title": "A Tale of Forgotten Dreams",
+            "tags": [
+                "classic",
+                "romance"
+            ]
+        },
+        {
+            "id": 7,
+            "title": "Murder at Dawn",
+            "tags": [
+                "crime",
+                "mystery"
+            ]
+        },
+        {
+            "id": 8,
+            "title": "The Lost Kingdom",
+            "tags": [
+                "fiction",
+                "adventure"
+            ]
+        },
+        {
+            "id": 9,
+            "title": "Chronicles of the East",
+            "tags": [
+                "classic",
+                "fiction"
+            ]
+        },
+        {
+            "id": 10,
+            "title": "The Crystal Case",
+            "tags": [
+                "crime",
+                "thriller",
+                "mystery"
+            ]
+        },
+        {
+            "id": 11,
+            "title": "Winds of Autumn",
+            "tags": [
+                "classic",
+                "drama"
+            ]
+        },
+        {
+            "id": 12,
+            "title": "Beneath the City Lights",
+            "tags": [
+                "crime",
+                "urban",
+                "fiction"
+            ]
+        },
+        {
+            "id": 13,
+            "title": "Tides of Time",
+            "tags": [
+                "historical",
+                "classic"
+            ]
+        },
+        {
+            "id": 14,
+            "title": "The Forgotten Casebook",
+            "tags": [
+                "crime",
+                "detective"
+            ]
+        },
+        {
+            "id": 15,
+            "title": "Voices in the Dark",
+            "tags": [
+                "mystery",
+                "thriller"
+            ]
+        },
+        {
+            "id": 16,
+            "title": "Riverside Tales",
+            "tags": [
+                "classic",
+                "fiction"
+            ]
+        },
+        {
+            "id": 17,
+            "title": "The Shadow Conspiracy",
+            "tags": [
+                "crime",
+                "thriller"
+            ]
+        },
+        {
+            "id": 18,
+            "title": "Garden of Rust",
+            "tags": [
+                "fiction",
+                "drama"
+            ]
+        },
+        {
+            "id": 19,
+            "title": "The Last Voyage",
+            "tags": [
+                "adventure",
+                "classic"
+            ]
+        },
+        {
+            "id": 20,
+            "title": "Ashes of the Past",
+            "tags": [
+                "historical",
+                "drama"
+            ]
+        }
+    ],
+    "tags": [
+        "classic",
+        "crime",
+        "fiction",
+        "mystery",
+        "thriller",
+        "historical",
+        "drama",
+        "detective",
+        "romance ",
+        "adventure",
+        "urban"
+    ]
+}
